@@ -1,0 +1,4 @@
+3
+Huguinho 100 8
+Zezinho 90 10
+Luisinho 80 12
